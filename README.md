@@ -67,7 +67,6 @@ The agent dynamically updates the plan, re-evaluates lodging and attractions, re
 
 ### Prerequisites
 - Python 3.10+
-- (Optional) Gemini API Key (`GEMINI_API_KEY` or `GOOGLE_API_KEY`). If omitted, the agent runs in robust internal baseline mode without crashing.
 
 ### Installation
 ```bash
@@ -79,7 +78,7 @@ Create a `.env` file in the root directory:
 ```env
 GEMINI_API_KEY="your_api_key_here"
 ```
-*(Or enter your key directly inside the Streamlit sidebar).*
+
 
 ### Launch Application
 Use Python's module runner (recommended on Windows):
